@@ -450,4 +450,248 @@ body {
 }
 
 
+.document-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
 
+.filter-button {
+  padding: 9px 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: white;
+  color: #334155;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.filter-button:hover {
+  background-color: #f1f5f9;
+}
+
+.filter-button.active {
+  background-color: #2563eb;
+  border-color: #2563eb;
+  color: white;
+}
+
+/* Selected project details */
+
+.project-details {
+  width: 100%;
+  margin-top: 24px;
+  padding: 28px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+}
+
+.project-details h2 {
+  text-align: center;
+  color: #1e293b;
+  font-size: 24px;
+  margin: 0 0 28px;
+}
+
+/* Project information rows */
+.project-detail-row {
+  display: grid;
+  grid-template-columns: 130px minmax(0, 1fr);
+  gap: 16px;
+  margin-bottom: 18px;
+  align-items: center;
+}
+
+.project-detail-row strong {
+  text-align: left;
+  color: #334155;
+}
+
+.project-detail-row span {
+  text-align: left;
+  color: #64748b;
+  overflow-wrap: anywhere;
+}
+
+/* Status badges */
+.status-badge {
+  display: inline-block;
+  justify-self: start;
+  width: fit-content;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status-badge.completed {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.status-badge.in-progress {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.status-badge.pending {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+/* Progress section */
+.project-progress-section {
+  margin: 24px 0;
+  padding: 20px;
+  background-color: #f8fafc;
+  border-radius: 12px;
+}
+
+.project-progress-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.project-progress-info strong {
+  color: #334155;
+  font-size: 15px;
+}
+
+.project-progress-info span {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.project-progress-section .progress-track {
+  width: 100%;
+  height: 10px;
+  background-color: #e2e8f0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.project-progress-section .progress-fill {
+  height: 100%;
+  background-color: #2563eb;
+  border-radius: 10px;
+  transition: width 1s ease-in-out;
+}
+
+/* Back button */
+.project-details button {
+  display: block;
+  margin: 28px auto 0;
+}
+
+/* Mobile layout */
+@media (max-width: 480px) {
+  .project-details {
+    padding: 18px;
+  }
+
+  .project-detail-row {
+    grid-template-columns: 100px minmax(0, 1fr);
+    gap: 10px;
+  }
+}
+
+.project-information {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.project-information .project-detail-row {
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+/* Improve status spacing */
+.project-details > .project-detail-row {
+  margin-bottom: 24px;
+}
+
+
+.project-details button {
+  display: block;
+  margin: 30px auto 0;
+  padding: 11px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.project-details button:hover {
+  background-color: #1d4ed8;
+}/* Project tasks */
+.project-tasks {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.project-tasks h3 {
+  margin-bottom: 18px;
+  color: #1e293b;
+}
+
+.project-task {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  color: #475569;
+}
+
+.project-task input {
+  width: 17px;
+  height: 17px;
+  accent-color: #2563eb;
+}
+
+/* Project tasks */
+.project-tasks {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.project-tasks h3 {
+  margin-bottom: 18px;
+  color: #1e293b;
+}
+
+.project-task {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  color: #475569;
+}
+
+.project-task input {
+  width: 17px;
+  height: 17px;
+  accent-color: #2563eb;
+}
+
+
+.task-summary {
+  margin-bottom: 20px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.completion-message {
+  margin-top: 8px;
+  color: #16a34a;
+  font-weight: 600;
+}

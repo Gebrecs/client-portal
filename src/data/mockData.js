@@ -5,24 +5,72 @@ export const projects = [
       name: "Website Redesign",
       status: "In Progress",
       progress: 65,
+      description: "Redesign the website to improve its appearance and usability.",
+      deadline: "2026-12-15",
+      tasks: [
+  {
+    id: 1,
+    title: "Design homepage",
+    completed: true
+  },
+  {
+    id: 2,
+    title: "Create navigation",
+    completed: true
+  },
+  {
+    id: 3,
+    title: "Build contact page",
+    completed: false
+  },
+  {
+    id: 4,
+    title: "Test responsiveness",
+    completed: false
+  }
+]
     },
     {
       id: 2,
       name: "Client Dashboard",
       status: "Planning",
       progress: 25,
+      description: "Develop a dashboard for clients to track their projects and invoices.",
+      deadline: "2026-11-30",
+      tasks: [
+        { id: 1, title: "Design dashboard layout", completed: false },
+        { id: 2, title: "Create statistics cards", completed: false },
+        { id: 3, title: "Build project overview", completed: false },
+        { id: 4, title: "Test dashboard responsiveness", completed: false }
+      ]
     },
     {
       id: 3,
       name: "Appointment Booking Site",
       status: "Completed",
       progress: 100,
+      description: "Create a website that allows users to book appointments online.",
+      deadline: "2026-10-20",
+      tasks: [
+        { id: 1, title: "Design booking interface", completed: true },
+        { id: 2, title: "Create booking form", completed: true },
+        { id: 3, title: "Add availability calendar", completed: true },
+        { id: 4, title: "Test booking functionality", completed: true }
+      ]
     },
     {
         id: 4,
         name: "Travel Journal",
         status: "In Progress",
-        progress: 40
+        progress: 40,
+        description: "Develop a travel journal application for users to document their trips.",
+        deadline: "2026-12-01",
+        tasks: [
+        { id: 1, title: "Design travel journal layout", completed: true },
+        { id: 2, title: "Create destination cards", completed: false },
+        { id: 3, title: "Add travel details page", completed: false },
+        { id: 4, title: "Test responsiveness", completed: false }
+      ]
     }
   ];
 
